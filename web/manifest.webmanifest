@@ -1,0 +1,10 @@
+{
+  "name": "Budget Guard",
+  "short_name": "Budget Guard",
+  "description": "Student budgeting with fixed and flexible categories.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef2ef",
+  "theme_color": "#1e4d3c",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
